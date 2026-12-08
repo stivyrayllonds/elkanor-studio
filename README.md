@@ -1,65 +1,53 @@
 # Elkanor Studio
 
-### Красота • Стиль • Эстетика
+### Beauty • Style • Aesthetics
 
-Современный адаптивный сайт студии красоты, разработанный с использованием HTML, CSS и JavaScript.
+A modern and elegant responsive website for a beauty studio, built with HTML, CSS and JavaScript.
 
-## О проекте
+## About the Project
 
-**Elkanor Studio** — учебный проект для портфолио веб-разработчика, представляющий собой сайт студии красоты.
+Elkanor Studio is a front-end portfolio project designed to present beauty services through a clean, elegant and user-friendly website.
 
-Главная задача проекта — создать эстетичный, удобный и функциональный сайт, который эффектно презентует услуги студии и обеспечивает комфортное взаимодействие с пользователями.
+The design combines soft blue shades, delicate pink accents and modern typography to create a calm and sophisticated visual identity.
 
-В дизайне сочетаются нежные голубые оттенки, пастельные розовые акценты и современная типографика, создающие атмосферу элегантности и лёгкости.
+## Features
 
-## Возможности сайта
+- Responsive design for desktop, tablet and mobile devices
+- Modern navigation with a mobile-friendly menu
+- Elegant hero section
+- Beauty services with descriptions and pricing
+- Studio advantages section
+- Contact information
+- Interactive booking form
+- JavaScript form validation
+- Smooth animations and hover effects
 
-- Адаптивная вёрстка для компьютеров, планшетов и смартфонов.
-- Современная навигация с мобильным меню.
-- Привлекательный главный экран.
-- Раздел услуг с описаниями и ценами.
-- Блок с преимуществами студии.
-- Контактная информация.
-- Интерактивная форма записи.
-- Проверка введённых данных с помощью JavaScript.
-- Плавные анимации и эффекты при наведении.
+## Technologies
 
-## Используемые технологии
+- HTML5
+- CSS3
+- JavaScript
+- Google Fonts — Montserrat and Playfair Display
 
-- **HTML5** — структура и разметка страниц.
-- **CSS3** — оформление, адаптивная вёрстка и анимации.
-- **JavaScript** — интерактивность и проверка форм.
-- **Google Fonts** — шрифты Montserrat и Playfair Display.
+## Design
 
-## Дизайн
+The website features a soft blue and pink color palette, elegant typography, clean layouts and a minimalist beauty-inspired aesthetic.
 
-Визуальная концепция сайта основана на сочетании:
+## Live Demo
 
-- Нежной голубой и пастельно-розовой палитры.
-- Элегантной типографики.
-- Минималистичного оформления.
-- Продуманного расположения элементов.
-- Плавных переходов и интерактивных деталей.
+[View Elkanor Studio](https://papaya-pasca-f1e064.netlify.app)
 
-## Предпросмотр
+## Preview
 
-![Elkanor Studio — предпросмотр сайта](./elkanor-preview.png)
+![Elkanor Studio Preview](./elkanor-preview.png)
 
-## Демо-версия
+## Purpose
 
-Посмотреть опубликованный сайт:
+This project was created as part of my front-end development portfolio to practice website structure, responsive design, CSS styling and JavaScript functionality.
 
-[**Открыть Elkanor Studio**](https://papaya-pasca-f1e064.netlify.app)
+## Disclaimer
 
-## Цель проекта
-
-Проект создан в рамках обучения веб-разработке и формирования профессионального портфолио.
-
-В процессе разработки были закреплены навыки создания HTML-структуры, адаптивной CSS-вёрстки, работы с JavaScript, обработки пользовательского ввода и публикации готового сайта.
-
-## Примечание
-
-Данный сайт является учебным проектом. Название студии, услуги, цены и контактные данные вымышлены и используются исключительно в демонстрационных целях.
+This is an educational portfolio project. All business details, services, prices and contact information are fictional.
 
 ---
 
