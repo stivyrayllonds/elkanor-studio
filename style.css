@@ -1,0 +1,916 @@
+/* =====================================
+   1. ОСНОВНЫЕ НАСТРОЙКИ
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #F5F7FC;
+    color: #293B59;
+}
+
+
+/* =====================================
+   2. ЦВЕТОВАЯ ПАЛИТРА
+===================================== */
+
+:root {
+    --background: #F5F7FC;
+    --dark: #293B59;
+    --gold: #E99AB9;
+    --light: #FFFFFF;
+    --dark-blue: #293B59;
+
+    --blue: #8DBCE8;
+    --light-blue: #DCEEFF;
+    --pink: #F7DCE8;
+    --pink-dark: #D77FA4;
+    --text: #52647E;
+}
+
+
+/* =====================================
+   3. ШАПКА САЙТА
+===================================== */
+
+.header {
+    min-height: 85px;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--light-blue);
+}
+
+.logo {
+    color: var(--dark);
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: var(--pink-dark);
+}
+
+.navigation {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-left: 60px;
+}
+
+.navigation a {
+    color: var(--dark);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.navigation a:hover {
+    color: var(--pink-dark);
+}
+
+.header-button {
+    margin-left: auto;
+    padding: 13px 23px;
+
+    background: var(--dark);
+    color: white;
+
+    text-decoration: none;
+    border-radius: 8px;
+
+    transition: all 0.3s;
+}
+
+.header-button:hover {
+    background: var(--blue);
+    color: var(--dark);
+    transform: translateY(-3px);
+}
+
+/* ===== EDITORIAL CONTACTS ===== */
+
+.contacts {
+    padding: 120px 8%;
+    background: #F5F7FC;
+    color: var(--dark-blue);
+    text-align: center;
+}
+
+.contacts h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 4vw, 52px);
+    font-weight: 500;
+    color: var(--dark-blue);
+    margin-bottom: 20px;
+}
+
+.contacts > p:not(.subtitle) {
+    color: var(--text);
+    margin-bottom: 30px;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.contacts .subtitle {
+    color: var(--pink-dark);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   8. ПОДВАЛ САЙТА
+===================================== */
+
+.footer {
+    padding: 30px;
+    text-align: center;
+
+    background: #202F48;
+    color: white;
+}
+.footer-disclaimer {
+    margin-top: 12px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #C5D2E5;
+    opacity: 0.85;
+}
+
+
+/* =====================================
+   9. АДАПТИВНОСТЬ: ПЛАНШЕТЫ
+===================================== */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px 5%;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 60px 5%;
+    }
+
+    .hero-image {
+        width: 100%;
+        min-height: 300px;
+    }
+
+    .service-grid,
+    .advantages-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services,
+    .advantages {
+        padding: 70px 5%;
+    }
+
+    .contacts {
+        padding: 70px 5%;
+    }
+
+    .contacts h2 {
+        font-size: 30px;
+    }
+}
+
+
+/* =====================================
+   10. АДАПТИВНОСТЬ: ТЕЛЕФОНЫ
+===================================== */
+
+@media (max-width: 480px) {
+
+    .header-button {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .service-card {
+        padding: 25px;
+    }
+
+    .hero-image {
+        min-height: 250px;
+    }
+
+}
+
+/* ОТЗЫВЫ */
+.reviews {
+    padding: 70px 8%;
+    background-color: #F5F7FC;
+    text-align: center;
+}
+
+.reviews h2 {
+    color: #293B59;
+    margin-bottom: 35px;
+    font-size: 32px;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.review-card {
+    background-color: #F7DCE8;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(41, 59, 89, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-7px);
+}
+
+.review-card h3 {
+    color: #293B59;
+    margin-bottom: 15px;
+}
+
+.review-card p {
+    color: #52647E;
+    line-height: 1.6;
+}
+
+.review-card span {
+    display: block;
+    color: #D77FA4;
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+/* Адаптация отзывов для телефона */
+@media (max-width: 768px) {
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== EDITORIAL BOOKING FORM ===== */
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    max-width: 460px;
+    margin: 40px auto 70px;
+    padding: 35px;
+    background: white;
+    border: 1px solid #E7EAF3;
+    box-shadow: 12px 12px 0 var(--pink);
+}
+
+.booking-form input {
+    width: 100%;
+    padding: 17px 18px;
+    border: 1px solid #DCE5F0;
+    border-radius: 3px;
+    background: #F8FAFE;
+    color: var(--dark-blue);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.booking-form input:focus {
+    border-color: var(--pink-dark);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(215, 127, 164, 0.12);
+}
+
+.booking-form input::placeholder {
+    color: #9BA9BB;
+}
+
+.booking-form button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 55px;
+    padding: 17px;
+    border: none;
+    border-radius: 3px;
+    background: var(--dark-blue);
+    color: #FFFFFF;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    opacity: 1;
+    visibility: visible;
+    position: relative;
+    z-index: 2;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.booking-form button:hover {
+    background: var(--pink-dark);
+    transform: translateY(-2px);
+}
+
+.form-message {
+    color: #D77FA4;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.form-message.error {
+    color: #D9534F;
+}
+p.form-message.error {
+    color: #D9534F !important;
+}
+p.form-message:not(.error) {
+    color: #D77FA4 !important;
+}
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #293B59;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Мобильная версия */
+
+@media (max-width: 768px) {
+
+    .header {
+    position: relative;
+    flex-wrap: wrap;
+    padding-right: 10px;
+    padding-left: 6%;
+    }
+
+    .menu-toggle {
+    display: block;
+    margin-left: auto;
+    margin-right: 0;
+    padding: 5px 0 5px 10px;
+    }
+
+    .navigation {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .header-button {
+        display: none;
+    }
+
+}
+.service-card {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.service-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Красивые шрифты Elkanor Studio */
+
+/* Основные заголовки */
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+}
+
+/* Цены и номера услуг */
+.service-card span,
+.service-number {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Адаптация для небольших экранов */
+
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ===== EDITORIAL HERO ===== */
+
+.hero {
+    min-height: 650px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    background: #F5F7FC;
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 540px;
+}
+
+.hero .subtitle {
+    color: var(--pink-dark);
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 6vw, 88px);
+    line-height: 1.08;
+    font-weight: 500;
+    color: var(--dark-blue);
+    margin-bottom: 30px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--pink-dark);
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 420px;
+    color: var(--text);
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 35px;
+}
+
+.main-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 16px 25px;
+    background: var(--dark-blue);
+    color: white;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.main-button:hover {
+    background: var(--pink-dark);
+    transform: translateY(-3px);
+}
+
+.main-button span {
+    font-size: 18px;
+}
+
+.hero-note {
+    margin-top: 55px;
+    color: #9BA9BB;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.hero-image {
+    flex: 1;
+    width: auto;
+    min-height: 520px;
+    position: relative;
+    background-image: url("images/salon.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 0;
+    box-shadow: 18px 18px 0 var(--pink);
+}
+
+.hero-image-label {
+    position: absolute;
+    right: 0;
+    bottom: -35px;
+    color: var(--pink-dark);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+/* ===== EDITORIAL SERVICES ===== */
+
+.services {
+    padding: 110px 8%;
+    background: #FFFFFF;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.section-heading .subtitle {
+    color: var(--pink-dark);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 500;
+    color: var(--dark-blue);
+}
+
+/* Сетка услуг */
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Карточки */
+
+.service-card {
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: none;
+}
+
+/* Фотографии */
+
+.service-image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    border-radius: 0;
+    margin-bottom: 22px;
+    transition: filter 0.4s ease;
+}
+
+.service-card:hover .service-image {
+    filter: brightness(0.93);
+    transform: none;
+}
+
+/* Номер услуги */
+
+.service-number {
+    color: var(--pink-dark);
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+/* Название */
+
+.service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 500;
+    color: var(--dark-blue);
+    margin-bottom: 12px;
+}
+
+/* Описание */
+
+.service-card p {
+    color: var(--text);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+/* Цена */
+
+.service-card > span {
+    display: inline-block;
+    color: var(--pink-dark);
+    font-size: 14px;
+    font-weight: 600;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--pink-dark);
+}
+
+/* Адаптация */
+
+@media (max-width: 900px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 22px;
+    }
+}
+
+@media (max-width: 550px) {
+    .services {
+        padding: 75px 6%;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .section-heading h2 {
+        font-size: 38px;
+    }
+}
+/* ===== EDITORIAL ADVANTAGES ===== */
+
+.advantages {
+    padding: 120px 8%;
+    background: #F5F7FC;
+}
+
+.advantages-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 70px;
+}
+
+/* Фотография */
+
+.advantages-image {
+    width: 100%;
+    min-height: 620px;
+    position: relative;
+    background-image: url("images/advantages1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.advantages-image span {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+/* Текстовая часть */
+
+.advantages-content .subtitle {
+    color: var(--pink-dark);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.advantages-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5vw, 64px);
+    line-height: 1.15;
+    font-weight: 500;
+    color: var(--dark-blue);
+    margin-bottom: 25px;
+}
+
+.advantages-content h2 span {
+    display: block;
+    color: var(--pink-dark);
+    font-style: italic;
+}
+
+.advantages-description {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 45px;
+    max-width: 430px;
+}
+
+/* Преимущества */
+
+.advantage-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 23px 0;
+    border-top: 1px solid #E5DDE7;
+}
+
+.advantage-number {
+    color: var(--pink-dark);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-style: italic;
+}
+
+.advantage-item h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-blue);
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.advantage-item p {
+    color: var(--text);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* Мобильная версия */
+
+@media (max-width: 768px) {
+    .advantages {
+        padding: 75px 6%;
+    }
+
+    .advantages-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .advantages-image {
+        min-height: 400px;
+    }
+}
+/* ===== EDITORIAL CONTACT DETAILS ===== */
+
+.contact-details {
+    margin-top: 90px;
+}
+
+.contact-details > h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 500;
+    color: var(--dark-blue);
+    margin-bottom: 40px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.contact-card {
+    padding: 35px 20px;
+    background: white;
+    border: 1px solid #E7EAF3;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(41, 59, 89, 0.08);
+}
+
+.contact-icon {
+    color: var(--pink-dark);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.contact-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--dark-blue);
+    margin-bottom: 15px;
+}
+
+.contact-card p,
+.contact-card a {
+    color: var(--text);
+    font-size: 12px;
+    line-height: 1.9;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-card a:hover {
+    color: var(--pink-dark);
+}
+
+/* Адаптация для планшетов и телефонов */
+
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+        padding: 30px 20px;
+    }
+}
+
+    /* ===== FINAL MOBILE HERO FIX ===== */
+
+@media (max-width: 768px) {
+
+    /* Кнопка всегда синяя */
+
+    .hero a.main-button,
+    .hero a.main-button:link,
+    .hero a.main-button:visited,
+    .hero a.main-button:hover,
+    .hero a.main-button:focus,
+    .hero a.main-button:active {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        background: #293B59 !important;
+        color: #FFFFFF !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        transform: none;
+        border: none;
+    }
+    }
+/* ===== MOBILE HERO IMAGE ===== */
+
+@media (max-width: 768px) {
+    .hero-image {
+    display: block;
+    flex: none;
+    width: 100%;
+    height: 320px;
+    min-height: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 12px 12px 0 var(--pink);
+    margin: 0 12px 12px 0;
+}
+}
